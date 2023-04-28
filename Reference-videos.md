@@ -1,5 +1,4 @@
-| 1  | Devaunsh Vastrad | https://youtu.be/C7CYOOfb10s | In this vending machine , it gives vending machine as a product  |
-2 | | Devaunsh Vastrad | | https://youtu.be/bBb0YHlF7Fc | | in this type of vending machine user gets chocolates as their product |
+
 |Sl NO|Name|Link|Description|
 |-----|----|----|-----------|
 |1|Iliyas|[YouTube link](https://youtu.be/-gdm71P1k9c)|A vending machine is an automated machine that provides items such as snacks, beverages, cigarettes, and lottery tickets to consumers after cash, a credit card, or other forms of payment are inserted into the machine or otherwise made|
@@ -8,4 +7,4 @@
 |4|Srujana |https://youtu.be/cz3mrVOydTM|A vending machine is the one that dispenses small articles such as food or drinks when a coin or token is inserted in the machine, it provides users with a diverse range of products. They are primarily constructed with 4 major materials, galvanized steel, plastic, acrylic powder, coatings and polyurethane insulation and the bulk of the machine is constructed from galvanized steel.|
 |5| Tushar|https://youtu.be/BHQBsswUeT0| In this, the vending machine is built from cutting and assembling the MDF boards row wise. Then an Arduino board is used. This Arduino board is programmed according to the needs of the user. Then this Arduino board and all other electronic circuits are connected together. This vending machine features four discharging units controlled via four continuous rotation servo motors, a carrier system controlled via stepper motors, an LCD, four buttons for selecting an item and a coin detector.|
 |6| Devaunsh|https://youtu.be/C7CYOOfb10s | In this vending machine , it gives vending machine as a product  |
-|  | | Devaunsh Vastrad | | https://youtu.be/bBb0YHlF7Fc | | in this type of vending machine user gets chocolates as their product |
+|7| Devaunsh Vastrad  | https://youtu.be/bBb0YHlF7Fc | In this type of vending machine user gets chocolates as their product |
