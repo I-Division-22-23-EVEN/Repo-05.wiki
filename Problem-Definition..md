@@ -1,7 +1,9 @@
 Need Statement
+---------------
 There is a need to design and build a Vending machine which can vend candies.
 
 2.1 Question and Answers.
+--------------------------------
 
 | Sl.No | Questions | Answers | Objective/Function/Constraint |
 |-------|-----------|---------|-------------------------------|
@@ -21,3 +23,7 @@ There is a need to design and build a Vending machine which can vend candies.
 |14|Should it include different types of items?|Yes, it should include different types of items| Function|
 |15|Should the online payment work properly?|Yes, it should work properly as we will have given more than 1 bank account| Function|
 |16|Should things be displayed properly on the vending machine?|Yes, it should be displayed properly| Function|
+
+2.2 Problem Definition
+-------------------
+Design **a semi-automatic candy vending machine**,which is **able to do accurate and precise vending process**. The machine **should be easily portable and user friendly**. It **should be compact and cost effective**.The machine **should not exceed height of 2 feet** , it should **store candies around 500gms , cost to build machine should not exceed Rs5000** and also **only one user can access the machine at a time**. The **mode of payment should be cash or coins or online payment only**. The machine **should vend items, items should be displayed properly**, machine **should include different types of items** and it **should store coins and cash separately.**
